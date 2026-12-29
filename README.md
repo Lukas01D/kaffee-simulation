@@ -6,6 +6,7 @@ Lernseite zu Tutorium 5, Wärmeübertragung: Bleibt der Milchkaffee wärmer, wen
 
 | | |
 |:--|:--|
+| Fassung | 28.12.2026, Version 97dfa904e0 (steht auch in der Fußzeile der Seite) |
 | Bedienung | zehn Regler, „Abspielen“ und „Standardwerte“ (Werte des Aufgabenblatts); Deutsch und Englisch |
 | Technik | eine einzige Datei, `index.html`; läuft auch ohne Internet, speichert nichts und lädt nichts von anderen Servern |
 | Offline nutzen | `index.html` herunterladen und am Computer im Browser öffnen |
